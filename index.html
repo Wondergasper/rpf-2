@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Parenting Foundation | Empowering Families. Transforming Communities.</title>
+  <meta name="description" content="Real Parenting Foundation (RPF) is a Nigerian NGO dedicated to promoting healthy family life, reproductive health, youth empowerment, and community transformation across Nigeria." />
+  <meta name="keywords" content="Real Parenting Foundation, RPF Nigeria, family empowerment, community development, reproductive health, youth empowerment, NGO Nigeria" />
+  <meta property="og:title" content="Real Parenting Foundation – Empowering Families. Transforming Communities." />
+  <meta property="og:description" content="Join us in building stronger families and thriving communities across Nigeria." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,400&family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&family=Lora:ital,wght@1,400;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="preloader-logo">
+      <div class="preloader-circle">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="36" stroke="white" stroke-width="2" stroke-dasharray="226" stroke-dashoffset="226" class="preloader-ring"/>
+          <text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" fill="white" font-size="22" font-weight="800" font-family="Poppins">RPF</text>
+        </svg>
+      </div>
+      <p>Real Parenting Foundation</p>
+    </div>
+  </div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" width="44" height="44">
+            <circle cx="25" cy="25" r="24" fill="url(#logoGrad)"/>
+            <ellipse cx="25" cy="20" rx="5" ry="5.5" fill="white" opacity="0.95"/>
+            <ellipse cx="14" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <ellipse cx="36" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <path d="M12 38 Q25 28 38 38" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M7 42 Q14 35 20 38" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <path d="M43 42 Q36 35 30 38" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="50" y2="50">
+                <stop offset="0%" stop-color="#E85D04"/>
+                <stop offset="100%" stop-color="#F47920"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Real Parenting</span>
+          <span class="logo-sub">Foundation</span>
+        </div>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#programs" class="nav-link">Programs</a></li>
+        <li><a href="#events" class="nav-link">Events</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#donate" class="nav-link">Donate</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#donate" class="btn btn-nav-cta" id="nav-donate-btn">Donate Now <i class="fas fa-heart"></i></a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" id="nav-drawer">
+    <div class="drawer-header">
+      <div class="nav-logo">
+        <div class="logo-icon small">
+          <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" width="36" height="36">
+            <circle cx="25" cy="25" r="24" fill="url(#logoGrad2)"/>
+            <ellipse cx="25" cy="20" rx="5" ry="5.5" fill="white" opacity="0.95"/>
+            <ellipse cx="14" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <ellipse cx="36" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <path d="M12 38 Q25 28 38 38" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="logoGrad2" x1="0" y1="0" x2="50" y2="50">
+                <stop offset="0%" stop-color="#E85D04"/>
+                <stop offset="100%" stop-color="#F47920"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Real Parenting</span>
+          <span class="logo-sub">Foundation</span>
+        </div>
+      </div>
+      <button class="drawer-close" id="drawer-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="#home" class="drawer-link">Home</a></li>
+      <li><a href="#about" class="drawer-link">About Us</a></li>
+      <li><a href="#programs" class="drawer-link">Programs</a></li>
+      <li><a href="#events" class="drawer-link">Events</a></li>
+      <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+      <li><a href="#donate" class="drawer-link">Donate</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <a href="#donate" class="btn btn-primary drawer-cta">Donate Now <i class="fas fa-heart"></i></a>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+      <div class="hero-bg-blob"></div>
+      <div class="hero-bg-blob blob-2"></div>
+      <div class="container hero-container">
+        <div class="hero-content" data-aos="fade-right">
+          <div class="hero-badge">
+            <i class="fas fa-star"></i>
+            <span>Registered NGO · CAC/IT/NO 113876</span>
+          </div>
+          <h1 class="hero-title">
+            Empowering <span class="gradient-text">Families.</span><br>
+            Transforming <span class="gradient-text">Communities.</span>
+          </h1>
+          <p class="hero-subtitle">
+            Real Parenting Foundation (RPF) is dedicated to building stronger families, healthier communities, and brighter futures across Nigeria — one life at a time.
+          </p>
+          <div class="hero-ctas">
+            <a href="#programs" class="btn btn-primary" id="hero-get-involved">Get Involved <i class="fas fa-arrow-right"></i></a>
+            <a href="#about" class="btn btn-outline-teal" id="hero-learn-more">Learn More <i class="fas fa-play-circle"></i></a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-avatars">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Volunteer" />
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Volunteer" />
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Volunteer" />
+              <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Volunteer" />
+            </div>
+            <span>Joined by <strong>500+</strong> passionate volunteers</span>
+          </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left">
+          <div class="hero-img-wrap">
+            <img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=700&q=80" alt="Nigerian family community program" class="hero-img" loading="eager" />
+            <div class="hero-badge-float float-1">
+              <div class="badge-icon"><i class="fas fa-users"></i></div>
+              <div class="badge-info">
+                <strong>5,000+</strong>
+                <span>Lives Impacted</span>
+              </div>
+            </div>
+            <div class="hero-badge-float float-2">
+              <div class="badge-icon teal"><i class="fas fa-heart"></i></div>
+              <div class="badge-info">
+                <strong>12+</strong>
+                <span>Years of Service</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-circle-deco"></div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ===== IMPACT STATS ===== -->
+    <section id="stats" class="stats-bar">
+      <div class="container stats-container">
+        <div class="stat-item" data-count="48">
+          <div class="stat-number"><span class="counter">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Communities Reached</div>
+          <div class="stat-icon"><i class="fas fa-map-marker-alt"></i></div>
+        </div>
+        <div class="stat-item" data-count="5000">
+          <div class="stat-number"><span class="counter">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Families Supported</div>
+          <div class="stat-icon"><i class="fas fa-home"></i></div>
+        </div>
+        <div class="stat-item" data-count="120">
+          <div class="stat-number"><span class="counter">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Programs Delivered</div>
+          <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        </div>
+        <div class="stat-item" data-count="500">
+          <div class="stat-number"><span class="counter">0</span><span class="stat-suffix">+</span></div>
+          <div class="stat-label">Active Volunteers</div>
+          <div class="stat-icon"><i class="fas fa-hands-helping"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about section">
+      <div class="container about-container">
+        <div class="about-image" data-aos="fade-right">
+          <div class="about-img-frame">
+            <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=600&q=80" alt="RPF community program" loading="lazy" />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-experience-badge">
+            <span class="exp-number">12+</span>
+            <span class="exp-text">Years of<br>Impact</span>
+          </div>
+        </div>
+        <div class="about-content" data-aos="fade-left">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">Building <span class="gradient-text">Stronger Families,</span><br>Healthier Nigeria</h2>
+          <blockquote class="about-quote">
+            "Every family deserves the knowledge, tools, and support to thrive."
+          </blockquote>
+          <p class="about-text">
+            The Real Parenting Foundation (RPF) is a faith-inspired, non-governmental organization registered in Nigeria (CAC/IT/NO 113876), committed to promoting healthy family life, reproductive health education, youth empowerment, and community transformation.
+          </p>
+          <p class="about-text">
+            Founded with a deep conviction that strong families are the bedrock of a prosperous society, RPF has worked tirelessly across communities in Nigeria — reaching parents, youth, and families with life-changing programs, advocacy, and support.
+          </p>
+          <div class="about-pillars">
+            <div class="pillar"><i class="fas fa-check-circle"></i> Faith-Based Approach</div>
+            <div class="pillar"><i class="fas fa-check-circle"></i> Community-Led Programs</div>
+            <div class="pillar"><i class="fas fa-check-circle"></i> Evidence-Based Interventions</div>
+            <div class="pillar"><i class="fas fa-check-circle"></i> Government Partnerships</div>
+          </div>
+          <a href="#programs" class="btn btn-primary" id="about-programs-btn">Our Programs <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="about-deco-circle"></div>
+    </section>
+
+    <!-- ===== PROGRAMS SECTION ===== -->
+    <section id="programs" class="programs section">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <div class="section-tag">What We Do</div>
+          <h2 class="section-title">Our <span class="gradient-text">Focus Areas</span></h2>
+          <p class="section-subtitle">Comprehensive programs designed to address the root causes of family breakdown and community challenges.</p>
+        </div>
+        <div class="programs-grid" data-aos="fade-up" data-aos-delay="100">
+          <div class="program-card" id="program-health">
+            <div class="program-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Health &amp; Wellness</h3>
+            <p>Promoting physical and mental health education for families and individuals in underserved communities.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+          <div class="program-card" id="program-skills">
+            <div class="program-icon"><i class="fas fa-tools"></i></div>
+            <h3>Skills Acquisition</h3>
+            <p>Equipping youth and women with vocational skills and entrepreneurship training for economic self-reliance.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+          <div class="program-card" id="program-family">
+            <div class="program-icon"><i class="fas fa-home"></i></div>
+            <h3>Family Life Education</h3>
+            <p>Seminars, workshops, and counselling sessions that strengthen family bonds and parenting skills.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+          <div class="program-card" id="program-youth">
+            <div class="program-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>Youth Empowerment</h3>
+            <p>Mentorship, leadership training, and life skills programs that shape the next generation of Nigerian leaders.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+          <div class="program-card" id="program-outreach">
+            <div class="program-icon"><i class="fas fa-hands-helping"></i></div>
+            <h3>Community Outreach</h3>
+            <p>Grassroots mobilization, community clean-ups, food drives, and social welfare initiatives.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+          <div class="program-card" id="program-repro">
+            <div class="program-icon"><i class="fas fa-ribbon"></i></div>
+            <h3>Reproductive Health</h3>
+            <p>Safe, accurate, and culturally sensitive education on reproductive health, family planning, and maternal care.</p>
+            <a href="#contact" class="program-link">Learn More <i class="fas fa-arrow-right"></i></a>
+            <div class="card-top-border"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EVENTS SECTION ===== -->
+    <section id="events" class="events section bg-cream">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <div class="section-tag">What's Happening</div>
+          <h2 class="section-title">Upcoming <span class="gradient-text">Events</span></h2>
+          <p class="section-subtitle">Join us at our next community events and make a difference.</p>
+        </div>
+        <div class="events-grid" data-aos="fade-up" data-aos-delay="100">
+          <div class="event-card" id="event-1">
+            <div class="event-date-badge">
+              <span class="event-month">MAY</span>
+              <span class="event-day">10</span>
+            </div>
+            <div class="event-body">
+              <div class="event-location"><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</div>
+              <h3 class="event-title">Family Life Conference 2026</h3>
+              <p class="event-desc">A one-day gathering of parents, educators, and community leaders to discuss modern parenting challenges and solutions.</p>
+              <a href="#contact" class="btn btn-outline-orange btn-sm" id="event-1-register">Register <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="event-card" id="event-2">
+            <div class="event-date-badge">
+              <span class="event-month">JUN</span>
+              <span class="event-day">25</span>
+            </div>
+            <div class="event-body">
+              <div class="event-location"><i class="fas fa-map-marker-alt"></i> Abuja, Nigeria</div>
+              <h3 class="event-title">Youth Leadership Summit</h3>
+              <p class="event-desc">Empowering young Nigerians aged 15–30 with leadership tools, mentorship, and networking opportunities.</p>
+              <a href="#contact" class="btn btn-outline-orange btn-sm" id="event-2-register">Register <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+          <div class="event-card" id="event-3">
+            <div class="event-date-badge">
+              <span class="event-month">JUL</span>
+              <span class="event-day">05</span>
+            </div>
+            <div class="event-body">
+              <div class="event-location"><i class="fas fa-map-marker-alt"></i> Port Harcourt, Nigeria</div>
+              <h3 class="event-title">Community Health Fair</h3>
+              <p class="event-desc">Free health screenings, reproductive health counselling, and wellness workshops for community members.</p>
+              <a href="#contact" class="btn btn-outline-orange btn-sm" id="event-3-register">Register <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta" data-aos="fade-up">
+          <a href="#contact" class="btn btn-outline-dark" id="view-all-events">View All Events <i class="fas fa-calendar-alt"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <div class="section-tag">Voices of Change</div>
+          <h2 class="section-title">What People <span class="gradient-text">Say About Us</span></h2>
+        </div>
+        <div class="testimonials-carousel" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonials-track" id="testimonials-track">
+            <div class="testimonial-card active" id="testi-1">
+              <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
+              <p class="testi-text">"RPF's family life seminar completely transformed how I relate to my children. I learned that parenting is not about control — it's about connection. Thank you for this gift."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/women/54.jpg" alt="Mrs. Adaeze Okonkwo" />
+                <div>
+                  <strong>Mrs. Adaeze Okonkwo</strong>
+                  <span>Parent, Enugu State</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card" id="testi-2">
+              <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
+              <p class="testi-text">"The skills acquisition training gave me the confidence to start my own tailoring business. RPF didn't just teach me a skill — they gave me a future."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/men/41.jpg" alt="Mr. Tunde Adesanya" />
+                <div>
+                  <strong>Mr. Tunde Adesanya</strong>
+                  <span>Entrepreneur, Ogun State</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card" id="testi-3">
+              <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
+              <p class="testi-text">"As a community leader, I've seen how RPF's outreach programs have changed attitudes about reproductive health in our village. They are doing what government cannot alone."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Chief Mrs. Ngozi Eze" />
+                <div>
+                  <strong>Chief Mrs. Ngozi Eze</strong>
+                  <span>Community Leader, Anambra</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-nav">
+            <button class="testi-btn prev" id="testi-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+            <div class="testi-dots">
+              <span class="testi-dot active" data-idx="0"></span>
+              <span class="testi-dot" data-idx="1"></span>
+              <span class="testi-dot" data-idx="2"></span>
+            </div>
+            <button class="testi-btn next" id="testi-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section id="gallery" class="gallery section bg-cream">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <div class="section-tag">In Pictures</div>
+          <h2 class="section-title">Our <span class="gradient-text">Gallery</span></h2>
+          <p class="section-subtitle">A glimpse of our work across communities in Nigeria.</p>
+        </div>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-item" id="gallery-1">
+            <img src="https://images.unsplash.com/photo-1527525443983-6e60c75fff46?w=500&q=80" alt="Community program" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-item tall" id="gallery-2">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&q=80" alt="Family education workshop" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-item" id="gallery-3">
+            <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=500&q=80" alt="Youth empowerment" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-item" id="gallery-4">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173ff9e5831?w=500&q=80" alt="Health fair" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-item wide" id="gallery-5">
+            <img src="https://images.unsplash.com/photo-1571019613576-2b22c76fd955?w=700&q=80" alt="Skills training" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+          <div class="gallery-item" id="gallery-6">
+            <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=500&q=80" alt="Community outreach" loading="lazy" />
+            <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+          </div>
+        </div>
+        <div class="section-cta" data-aos="fade-up">
+          <a href="#contact" class="btn btn-outline-dark" id="see-full-gallery">See Full Gallery <i class="fas fa-images"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+      <img src="" alt="Gallery image" id="lightbox-img" />
+    </div>
+
+    <!-- ===== PARTNERS SECTION ===== -->
+    <section id="partners" class="partners section">
+      <div class="container">
+        <div class="section-header centered" data-aos="fade-up">
+          <div class="section-tag">Our Partners</div>
+          <h2 class="section-title">Partners &amp; <span class="gradient-text">Supporters</span></h2>
+        </div>
+        <div class="partners-marquee" data-aos="fade-up" data-aos-delay="100">
+          <div class="marquee-track" id="marquee-track">
+            <div class="partner-logo" id="partner-1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Borno_State_Government_Logo.jpg/120px-Borno_State_Government_Logo.jpg" alt="Borno State Government" /></div>
+            <div class="partner-logo" id="partner-2"><span class="partner-text">UNFPA Nigeria</span></div>
+            <div class="partner-logo" id="partner-3"><span class="partner-text">WHO Nigeria</span></div>
+            <div class="partner-logo" id="partner-4"><span class="partner-text">NAFDAC</span></div>
+            <div class="partner-logo" id="partner-5"><span class="partner-text">NCWD</span></div>
+            <div class="partner-logo" id="partner-6"><span class="partner-text">FMOH</span></div>
+            <div class="partner-logo" id="partner-7"><span class="partner-text">NPC Nigeria</span></div>
+            <!-- Duplicated for seamless loop -->
+            <div class="partner-logo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Borno_State_Government_Logo.jpg/120px-Borno_State_Government_Logo.jpg" alt="Borno State Government" /></div>
+            <div class="partner-logo"><span class="partner-text">UNFPA Nigeria</span></div>
+            <div class="partner-logo"><span class="partner-text">WHO Nigeria</span></div>
+            <div class="partner-logo"><span class="partner-text">NAFDAC</span></div>
+            <div class="partner-logo"><span class="partner-text">NCWD</span></div>
+            <div class="partner-logo"><span class="partner-text">FMOH</span></div>
+            <div class="partner-logo"><span class="partner-text">NPC Nigeria</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DONATE / CTA SECTION ===== -->
+    <section id="donate" class="donate section">
+      <div class="donate-bg"></div>
+      <div class="container donate-container">
+        <div class="donate-content" data-aos="fade-right">
+          <div class="section-tag light">Make a Difference</div>
+          <h2 class="donate-title">Your Support <span class="donate-highlight">Changes Lives</span></h2>
+          <p class="donate-subtitle">Every naira donated goes directly to empowering families and transforming communities across Nigeria. Your generosity fuels our mission.</p>
+          <div class="donate-amounts">
+            <button class="amount-btn" id="amt-1000" data-amount="1000">₦1,000</button>
+            <button class="amount-btn" id="amt-5000" data-amount="5000">₦5,000</button>
+            <button class="amount-btn active" id="amt-10000" data-amount="10000">₦10,000</button>
+            <button class="amount-btn" id="amt-custom" data-amount="custom">Custom</button>
+          </div>
+          <a href="#bank-details" class="btn btn-white-orange" id="donate-now-cta">Donate Today <i class="fas fa-heart"></i></a>
+        </div>
+        <div class="bank-card" id="bank-details" data-aos="fade-left">
+          <div class="bank-card-header">
+            <i class="fas fa-university"></i>
+            <span>Bank Details</span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-label">Account Name</span>
+            <span class="bank-value">Real Parenting Foundation</span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-label">Account Number</span>
+            <div class="bank-value-copy">
+              <span id="acct-number">0123456789</span>
+              <button class="copy-btn" id="copy-acct" aria-label="Copy account number"><i class="fas fa-copy"></i></button>
+            </div>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-label">Bank</span>
+            <span class="bank-value">First Bank of Nigeria</span>
+          </div>
+          <div class="bank-detail-row">
+            <span class="bank-label">Sort Code</span>
+            <span class="bank-value">011</span>
+          </div>
+          <div class="bank-note">
+            <i class="fas fa-info-circle"></i>
+            <span>Please send proof of payment to <strong>donate@rpfoundation.org.ng</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact section bg-cream">
+      <div class="container contact-container">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title">Contact <span class="gradient-text">Us</span></h2>
+          <p class="contact-intro">We'd love to hear from you. Reach out for partnerships, volunteering, speaking engagements, or general enquiries.</p>
+          <div class="contact-details">
+            <div class="contact-item" id="contact-address">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Address</strong>
+                <span>12 Foundation Close, Lekki Phase 1,<br>Lagos State, Nigeria</span>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-email">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:info@rpfoundation.org.ng">info@rpfoundation.org.ng</a>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-phone">
+              <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+2348012345678">+234 801 234 5678</a>
+              </div>
+            </div>
+            <div class="contact-item" id="contact-hours">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Office Hours</strong>
+                <span>Mon – Fri: 8:00am – 5:00pm</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" id="social-facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" id="social-instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link whatsapp" id="social-whatsapp" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-link" id="social-twitter" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send Us a Message</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-email-input">Email Address</label>
+                <input type="email" id="contact-email-input" name="email" placeholder="Your email address" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="contact-submit">Send Message <i class="fas fa-paper-plane"></i></button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col brand-col">
+        <div class="footer-logo">
+          <svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg" width="40" height="40">
+            <circle cx="25" cy="25" r="24" fill="url(#footerLogoGrad)"/>
+            <ellipse cx="25" cy="20" rx="5" ry="5.5" fill="white" opacity="0.95"/>
+            <ellipse cx="14" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <ellipse cx="36" cy="22" rx="3.5" ry="3.5" fill="white" opacity="0.8"/>
+            <path d="M12 38 Q25 28 38 38" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M7 42 Q14 35 20 38" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <path d="M43 42 Q36 35 30 38" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <defs>
+              <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="50" y2="50">
+                <stop offset="0%" stop-color="#E85D04"/>
+                <stop offset="100%" stop-color="#FFB347"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="footer-logo-text">
+            <span>Real Parenting</span>
+            <span>Foundation</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Empowering Families.<br>Transforming Communities.<br>Building a Better Nigeria.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Our Programs</h4>
+        <ul class="footer-links">
+          <li><a href="#programs">Health &amp; Wellness</a></li>
+          <li><a href="#programs">Skills Acquisition</a></li>
+          <li><a href="#programs">Family Life Education</a></li>
+          <li><a href="#programs">Youth Empowerment</a></li>
+          <li><a href="#programs">Community Outreach</a></li>
+          <li><a href="#programs">Reproductive Health</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Contact Us</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> 12 Foundation Close, Lekki, Lagos</li>
+          <li><i class="fas fa-phone-alt"></i> <a href="tel:+2348012345678">+234 801 234 5678</a></li>
+          <li><i class="fas fa-envelope"></i> <a href="mailto:info@rpfoundation.org.ng">info@rpfoundation.org.ng</a></li>
+          <li><i class="fab fa-whatsapp"></i> <a href="#">WhatsApp Us</a></li>
+        </ul>
+        <div class="footer-newsletter">
+          <h5>Newsletter</h5>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Your email" required />
+            <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Real Parenting Foundation. All Rights Reserved.</p>
+        <p>Registered NGO · <strong>CAC/IT/NO 113876</strong> · Designed with <i class="fas fa-heart" style="color:#F47920"></i> for Nigeria</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toast-message">Copied!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
