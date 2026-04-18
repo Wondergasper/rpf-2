@@ -1386,8 +1386,15 @@ input, textarea, button { font-family: inherit; }
 [data-aos].aos-animate { opacity: 1 !important; transform: none !important; }
 
 /* ===== RESPONSIVE ===== */
+
+/* Tablet: 768px - 1024px */
 @media (max-width: 1024px) {
-  .hero-container { grid-template-columns: 1fr; gap: 40px; padding: 60px 24px; }
+  .container { padding: 0 20px; }
+  .hero-container { 
+    grid-template-columns: 1fr; 
+    gap: 40px; 
+    padding: 60px 20px; 
+  }
   .hero-visual { order: -1; }
   .hero-img { height: 380px; }
   .float-1, .float-2 { display: none; }
@@ -1398,35 +1405,271 @@ input, textarea, button { font-family: inherit; }
   .contact-container { grid-template-columns: 1fr; }
   .stats-container { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
+  
+  /* About section */
+  .about-image { max-width: 500px; margin: 0 auto; }
+  .about-content { text-align: center; }
+  .about-pillars { justify-content: center; }
+  
+  /* Programs */
+  .program-card { padding: 24px; }
+  .program-icon { width: 56px; height: 56px; font-size: 1.5rem; }
+  
+  /* Events */
+  .event-date { flex-direction: row; gap: 8px; }
+  
+  /* CTA sections */
+  .cta-section { padding: 64px 24px; }
+  .cta-content { padding: 40px 32px; }
+  
+  /* Testimonials */
+  .testimonial-slider { padding: 0 20px; }
+  
+  /* Gallery */
+  .gallery-grid { gap: 12px; }
+  
+  /* Contact */
+  .contact-info-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+/* Mobile: below 768px */
 @media (max-width: 768px) {
-  :root { --nav-height: 64px; }
-  .section { padding: 64px 0; }
+  :root { 
+    --nav-height: 64px; 
+    --radius-md: 12px;
+    --radius-lg: 16px;
+  }
+  
+  .section { padding: 56px 0; }
+  .section-title { font-size: 1.75rem; }
+  .section-subtitle { font-size: 0.95rem; }
+  
+  /* Navigation */
   .nav-links { display: none; }
   .hamburger { display: flex; }
-  .hero-title { font-size: 2.2rem; }
-  .programs-grid { grid-template-columns: 1fr; }
-  .events-grid { grid-template-columns: 1fr; }
-  .gallery-grid { grid-template-columns: 1fr 1fr; }
-  .gallery-item.wide { grid-column: span 2; }
-  .form-row { grid-template-columns: 1fr; }
-  .stats-container { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .nav-container { padding: 0 16px; }
+  
+  /* Hero */
+  .hero { min-height: auto; padding-top: calc(var(--nav-height) + 40px); padding-bottom: 60px; }
+  .hero-title { font-size: 2rem; line-height: 1.2; }
+  .hero-subtitle { font-size: 1rem; }
+  .hero-badge { font-size: 0.7rem; padding: 6px 12px; }
+  .hero-ctas { flex-direction: column; gap: 12px; }
+  .hero-ctas .btn { width: 100%; justify-content: center; }
+  .hero-trust { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .hero-scroll-hint { display: none; }
+  .hero-img { height: 280px; }
+  
+  /* Stats */
+  .stats-bar { padding: 40px 0; }
+  .stats-container { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 16px; 
+  }
+  .stat-item { padding: 16px 12px; }
   .stat-item:not(:last-child)::after { display: none; }
-  .testimonial-card { padding: 32px 24px; }
-  .footer-grid { grid-template-columns: 1fr; gap: 32px; }
-  .footer-bottom-inner { flex-direction: column; text-align: center; }
-  .bank-detail-row { flex-direction: column; align-items: flex-start; gap: 4px; }
-  .donate-amounts { gap: 8px; }
-  .about-pillars { grid-template-columns: 1fr; }
+  .stat-number { font-size: 1.75rem; }
+  .stat-label { font-size: 0.8rem; }
+  
+  /* About */
+  .about-image { margin-bottom: 24px; }
+  .about-pillars { grid-template-columns: 1fr; gap: 12px; }
+  .pillar-item { padding: 16px; }
+  .about-img-frame { border-width: 3px; }
+  
+  /* Programs */
+  .programs-grid { grid-template-columns: 1fr; gap: 16px; }
+  .program-card { padding: 20px; }
+  .program-icon { width: 48px; height: 48px; font-size: 1.25rem; }
+  .program-title { font-size: 1.1rem; }
+  .program-link { font-size: 0.85rem; }
+  
+  /* Events */
+  .events-grid { grid-template-columns: 1fr; gap: 16px; }
+  .event-card { padding: 20px; }
+  .event-meta { flex-wrap: wrap; gap: 8px; }
+  
+  /* Gallery */
+  .gallery-grid { 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 8px; 
+  }
+  .gallery-item.wide { grid-column: span 2; }
+  .gallery-overlay { padding: 12px; }
+  .gallery-title { font-size: 0.9rem; }
+  
+  /* Testimonials */
+  .testimonial-card { 
+    padding: 24px 20px; 
+    margin: 0 8px;
+  }
+  .testi-avatar { width: 56px; height: 56px; }
+  .testi-name { font-size: 1rem; }
+  .testi-text { font-size: 0.9rem; }
+  .testi-nav { gap: 8px; }
+  .testi-btn { width: 36px; height: 36px; }
+  
+  /* CTA Sections */
+  .cta-section { padding: 48px 20px; }
+  .cta-content { 
+    padding: 32px 24px; 
+    border-radius: var(--radius-lg);
+  }
+  .cta-title { font-size: 1.5rem; }
+  .cta-text { font-size: 0.95rem; }
+  
+  /* Donate */
+  .donate-amounts { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 8px; 
+  }
+  .donate-amount { padding: 12px; font-size: 0.9rem; }
+  .donate-form { padding: 24px; }
+  .donate-options { flex-direction: column; gap: 12px; }
+  .donate-option { width: 100%; justify-content: center; }
+  
+  /* Contact */
+  .contact-container { gap: 32px; }
   .contact-form-wrap { padding: 24px; }
+  .contact-info-grid { grid-template-columns: 1fr; gap: 16px; }
+  .contact-info-item { padding: 16px; }
+  .form-row { grid-template-columns: 1fr; }
+  .form-group { margin-bottom: 16px; }
+  .form-input, .form-textarea { 
+    padding: 12px 16px; 
+    font-size: 0.95rem;
+  }
+  
+  /* Footer */
+  .footer { padding-top: 48px; }
+  .footer-grid { 
+    grid-template-columns: 1fr; 
+    gap: 32px; 
+    text-align: center;
+  }
+  .footer-brand { align-items: center; }
+  .footer-social { justify-content: center; }
+  .footer-links { text-align: center; }
+  .footer-title { text-align: center; }
+  .footer-bottom { margin-top: 32px; padding: 20px 0; }
+  .footer-bottom-inner { 
+    flex-direction: column; 
+    text-align: center; 
+    gap: 12px; 
+  }
+  .bank-detail-row { 
+    flex-direction: column; 
+    align-items: flex-start; 
+    gap: 4px; 
+  }
+  
+  /* Buttons */
+  .btn { 
+    padding: 12px 20px; 
+    font-size: 0.9rem;
+  }
+  .btn-sm { padding: 8px 16px; font-size: 0.8rem; }
+  .btn-nav-cta { padding: 8px 16px; font-size: 0.8rem; }
+  
+  /* Utilities */
+  .section-header.centered { margin-bottom: 40px; }
+  .section-cta { margin-top: 32px; }
 }
 
+/* Small Mobile: below 480px */
 @media (max-width: 480px) {
-  .hero-ctas { flex-direction: column; }
-  .hero-ctas .btn { width: 100%; justify-content: center; }
+  html { font-size: 14px; }
+  
+  .container { padding: 0 16px; }
+  .section { padding: 48px 0; }
+  .section-title { font-size: 1.5rem; }
+  
+  /* Hero */
+  .hero-title { font-size: 1.75rem; }
+  .hero-subtitle { font-size: 0.9rem; }
+  .hero-img { height: 220px; }
+  .hero-badge { font-size: 0.65rem; }
+  
+  /* Stats */
+  .stats-container { 
+    grid-template-columns: 1fr 1fr; 
+    gap: 12px;
+  }
+  .stat-number { font-size: 1.5rem; }
+  .stat-label { font-size: 0.75rem; }
+  
+  /* About */
+  .about-pillars { gap: 8px; }
+  .pillar-icon { width: 40px; height: 40px; font-size: 1rem; }
+  .pillar-title { font-size: 0.95rem; }
+  
+  /* Programs */
+  .program-card { padding: 16px; }
+  .program-icon { width: 40px; height: 40px; font-size: 1.1rem; }
+  
+  /* Gallery */
   .gallery-grid { grid-template-columns: 1fr; }
   .gallery-item.wide { grid-column: span 1; }
-  .stats-container { grid-template-columns: 1fr 1fr; }
-  .testi-btn .fas { font-size: 0.8rem; }
+  
+  /* Testimonials */
+  .testimonial-card { padding: 20px 16px; }
+  .testi-btn .fas { font-size: 0.75rem; }
+  
+  /* Donate */
+  .donate-amounts { grid-template-columns: repeat(2, 1fr); }
+  .donate-amount { padding: 10px; }
+  
+  /* Contact */
+  .contact-form-wrap { padding: 20px 16px; }
+  .contact-info-item { padding: 12px; }
+  
+  /* Footer */
+  .footer-grid { gap: 24px; }
+  .footer-links { gap: 8px; }
+  .footer-link { font-size: 0.85rem; }
+}
+
+/* Touch device improvements */
+@media (hover: none) {
+  .btn:hover { transform: none; }
+  .nav-link:hover::after { right: 50%; left: 50%; }
+  .program-card:hover { transform: none; }
+  .event-card:hover { transform: none; }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  
+  /* Make touch targets larger */
+  .nav-link, .drawer-link, .footer-link {
+    padding: 12px;
+  }
+  
+  /* Remove hover-dependent animations on touch */
+  .hero-img:hover { transform: none; }
+}
+
+/* Landscape orientation adjustments */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { 
+    min-height: auto; 
+    padding: 80px 24px 40px;
+  }
+  .hero-container { 
+    grid-template-columns: 1fr 1fr; 
+    gap: 24px; 
+    align-items: center;
+  }
+  .hero-visual { order: 0; }
+  .hero-img { height: 200px; }
+  .hero-title { font-size: 1.5rem; }
+  .hero-scroll-hint { display: none; }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  html { scroll-behavior: auto; }
 }
